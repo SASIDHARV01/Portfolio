@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects - Sasidhar</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Projects Section Container */
+    .projects-section {
+      max-width: 1100px;
+      margin: 100px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .projects-title {
+      font-size: 36px;
+      color: #2c2c2c;
+      margin-bottom: 15px;
+    }
+
+    .projects-subtitle {
+      font-size: 18px;
+      color: #555;
+      margin-bottom: 40px;
+    }
+
+    /* Grid for project cards */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    /* Individual Project Card */
+    .project-card {
+      background: #f0f4ff;
+      border-radius: 15px;
+      padding: 25px 20px;
+      box-shadow:
+        0 4px 15px rgba(68, 94, 240, 0.25),
+        0 0 10px rgba(68, 94, 240, 0.15);
+      transition: box-shadow 0.4s ease, transform 0.4s ease;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .project-card:hover {
+      box-shadow:
+        0 8px 30px rgba(68, 94, 240, 0.5),
+        0 0 25px rgba(68, 94, 240, 0.7);
+      transform: translateY(-8px);
+    }
+
+    .project-card h3 {
+      color: rgb(45, 45, 255);
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
+
+    .project-card p {
+      color: #444;
+      font-size: 16px;
+      line-height: 1.4;
+      flex-grow: 1;
+      margin-bottom: 20px;
+    }
+
+    .project-link {
+      align-self: flex-start;
+      background: rgb(45, 45, 255);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      transition: background 0.3s ease;
+      box-shadow: 0 4px 10px rgba(45, 45, 255, 0.3);
+    }
+
+    .project-link:hover {
+      background: rgb(23, 23, 180);
+      box-shadow: 0 6px 15px rgba(23, 23, 180, 0.6);
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container1">
+      <p class="logo">Sasidhar</p>
+      <div class="nav-links" id="nav-links">
+         <a href="index.html" class="active">Home</a>
+        <a href="about.html">Profile</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="achiv.html">Achievements</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="projects-section section visible">
+    <h1 class="projects-title">My Projects</h1>
+    <p class="projects-subtitle">A collection of real-world applications showcasing my work in full-stack development, AI, and scalable systems.</p>
+
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Online Productivity Tracker</h3>
+        <p>A full-stack task management system with analytics, time tracking, and performance insights built using Flask, PostgreSQL, and JavaScript.</p>
+        <a href="https://github.com/SASIDHARV01/onlineproductivitytracker.git" class="project-link" target="_blank" rel="noopener">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Aura Vision</h3>
+        <p>An AI-powered real-time object detection system using YOLO and computer vision to enhance environmental awareness and automation.</p>
+        <a href="#" class="project-link" target="_blank" rel="noopener">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Customer Support Ticketing System</h3>
+        <p>A scalable Django-based platform for managing support tickets, user communication, and workflow automation.</p>
+        <a href="https://github.com/SASIDHARV01/customerSupport_ticketingSystem.git" class="project-link" target="_blank" rel="noopener">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Maritime Fleet Management System</h3>
+        <p>A real-time fleet monitoring solution providing operational insights, tracking, and analytics for efficient maritime logistics.</p>
+        <a href="https://github.com/SASIDHARV01/maritimeFleetManagement.git" class="project-link" target="_blank" rel="noopener">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Full-Stack Job Portal</h3>
+        <p>A web platform connecting job seekers and recruiters with real-time listings, authentication, and role-based dashboards.</p>
+        <a href="https://github.com/SASIDHARV01/jobportal.git" class="project-link" target="_blank" rel="noopener">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Automation Scripts Suite</h3>
+        <p>A collection of Python automation tools designed to streamline repetitive tasks, data processing, and workflow optimization.</p>
+        <a href="#" class="project-link" target="_blank" rel="noopener">View Code</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Sasidhar • All rights reserved</p>
+    <div class="social-footer">
+      <a href="mailto:youremail@example.com">Email</a> |
+      <a href="#" target="_blank">GitHub</a> |
+      <a href="#" target="_blank">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

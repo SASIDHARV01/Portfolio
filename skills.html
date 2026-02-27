@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>My Skills - Sasidhar</title>
+<style>
+  body {
+    padding: 40px 20px;
+    background: #fff;
+    min-height: 100vh;
+    color: #222;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  h1 {
+    font-size: 40px;
+    color: rgb(45, 45, 255);
+    margin-bottom: 40px;
+    text-align: center;
+  }
+  .skills-container {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px 50px;
+  }
+  .skill-card {
+    background: #f9faff;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(68, 94, 240, 0.2);
+    width: 180px;
+    padding: 30px 20px;
+    text-align: center;
+    position: relative;
+    flex-shrink: 0;
+  }
+  .skill-card h3 {
+    margin-top: 25px;
+    font-size: 20px;
+    color: rgb(45, 45, 255);
+    font-weight: 700;
+  }
+  .circle-chart {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+  }
+  svg {
+    transform: rotate(-90deg);
+    width: 150px;
+    height: 150px;
+  }
+  .circle-bg {
+    fill: none;
+    stroke: #e1e5ff;
+    stroke-width: 14;
+  }
+  .circle {
+    fill: none;
+    stroke: #445ef0;
+    stroke-width: 14;
+    stroke-linecap: round;
+    stroke-dasharray: 440;
+    stroke-dashoffset: 440;
+    transition: stroke-dashoffset 1.5s ease;
+  }
+  .percentage {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 30px;
+    font-weight: 700;
+    color: rgb(45, 45, 255);
+    user-select: none;
+  }
+  .back-btn {
+    display: inline-block;
+    margin: 40px auto 20px;
+    background: rgb(45, 45, 255);
+    color: white;
+    padding: 14px 32px;
+    border-radius: 30px;
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 18px;
+    text-align: center;
+    transition: background 0.3s ease;
+    cursor: pointer;
+    max-width: 180px;
+    display: block;
+  }
+  .back-btn:hover {
+    background: rgb(23, 23, 180);
+  }
+  footer {
+    background: rgb(45, 45, 255);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 16px;
+    margin-top: auto;
+    user-select: none;
+  }
+</style>
+</head>
+<body>
+
+<h1>My Skills</h1>
+
+<section class="skills-container">
+
+  <div class="skill-card">
+    <div class="circle-chart" data-percentage="92">
+      <svg>
+        <circle class="circle-bg" cx="75" cy="75" r="70"></circle>
+        <circle class="circle" cx="75" cy="75" r="70"></circle>
+      </svg>
+      <div class="percentage">0%</div>
+    </div>
+    <h3>Python & Automation</h3>
+  </div>
+
+  <div class="skill-card">
+    <div class="circle-chart" data-percentage="90">
+      <svg>
+        <circle class="circle-bg" cx="75" cy="75" r="70"></circle>
+        <circle class="circle" cx="75" cy="75" r="70"></circle>
+      </svg>
+      <div class="percentage">0%</div>
+    </div>
+    <h3>Full-Stack Development</h3>
+  </div>
+
+  <div class="skill-card">
+    <div class="circle-chart" data-percentage="88">
+      <svg>
+        <circle class="circle-bg" cx="75" cy="75" r="70"></circle>
+        <circle class="circle" cx="75" cy="75" r="70"></circle>
+      </svg>
+      <div class="percentage">0%</div>
+    </div>
+    <h3>JavaScript & Frontend Engineering</h3>
+  </div>
+
+  <div class="skill-card">
+    <div class="circle-chart" data-percentage="85">
+      <svg>
+        <circle class="circle-bg" cx="75" cy="75" r="70"></circle>
+        <circle class="circle" cx="75" cy="75" r="70"></circle>
+      </svg>
+      <div class="percentage">0%</div>
+    </div>
+    <h3>Flask & Django</h3>
+  </div>
+
+  <div class="skill-card">
+    <div class="circle-chart" data-percentage="87">
+      <svg>
+        <circle class="circle-bg" cx="75" cy="75" r="70"></circle>
+        <circle class="circle" cx="75" cy="75" r="70"></circle>
+      </svg>
+      <div class="percentage">0%</div>
+    </div>
+    <h3>AI & Machine Learning</h3>
+  </div>
+
+  <div class="skill-card">
+    <div class="circle-chart" data-percentage="86">
+      <svg>
+        <circle class="circle-bg" cx="75" cy="75" r="70"></circle>
+        <circle class="circle" cx="75" cy="75" r="70"></circle>
+      </svg>
+      <div class="percentage">0%</div>
+    </div>
+    <h3>Computer Vision (YOLO)</h3>
+  </div>
+
+  <div class="skill-card">
+    <div class="circle-chart" data-percentage="84">
+      <svg>
+        <circle class="circle-bg" cx="75" cy="75" r="70"></circle>
+        <circle class="circle" cx="75" cy="75" r="70"></circle>
+      </svg>
+      <div class="percentage">0%</div>
+    </div>
+    <h3>REST APIs & Backend Design</h3>
+  </div>
+
+  <div class="skill-card">
+    <div class="circle-chart" data-percentage="82">
+      <svg>
+        <circle class="circle-bg" cx="75" cy="75" r="70"></circle>
+        <circle class="circle" cx="75" cy="75" r="70"></circle>
+      </svg>
+      <div class="percentage">0%</div>
+    </div>
+    <h3>Database Design (PostgreSQL)</h3>
+  </div>
+
+  <div class="skill-card">
+    <div class="circle-chart" data-percentage="80">
+      <svg>
+        <circle class="circle-bg" cx="75" cy="75" r="70"></circle>
+        <circle class="circle" cx="75" cy="75" r="70"></circle>
+      </svg>
+      <div class="percentage">0%</div>
+    </div>
+    <h3>System Design Fundamentals</h3>
+  </div>
+
+  <div class="skill-card">
+    <div class="circle-chart" data-percentage="78">
+      <svg>
+        <circle class="circle-bg" cx="75" cy="75" r="70"></circle>
+        <circle class="circle" cx="75" cy="75" r="70"></circle>
+      </svg>
+      <div class="percentage">0%</div>
+    </div>
+    <h3>Java Programming</h3>
+  </div>
+
+  <div class="skill-card">
+    <div class="circle-chart" data-percentage="85">
+      <svg>
+        <circle class="circle-bg" cx="75" cy="75" r="70"></circle>
+        <circle class="circle" cx="75" cy="75" r="70"></circle>
+      </svg>
+      <div class="percentage">0%</div>
+    </div>
+    <h3>Problem Solving & DSA</h3>
+  </div>
+
+  <div class="skill-card">
+    <div class="circle-chart" data-percentage="88">
+      <svg>
+        <circle class="circle-bg" cx="75" cy="75" r="70"></circle>
+        <circle class="circle" cx="75" cy="75" r="70"></circle>
+      </svg>
+      <div class="percentage">0%</div>
+    </div>
+    <h3>Linux & Development Environment</h3>
+  </div>
+
+</section>
+
+<a href="index.html" class="back-btn">Back to Home</a>
+
+<footer>
+  &copy; 2026 Sasidhar. All rights reserved.
+</footer>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const circles = document.querySelectorAll('.circle-chart');
+
+    circles.forEach(circle => {
+      const circleElem = circle.querySelector('.circle');
+      const percentageElem = circle.querySelector('.percentage');
+      const radius = 70;
+      const circumference = 2 * Math.PI * radius;
+      const targetPercent = parseInt(circle.getAttribute('data-percentage'), 10);
+
+      circleElem.style.strokeDasharray = circumference;
+      circleElem.style.strokeDashoffset = circumference;
+
+      let currentPercent = 0;
+      const step = () => {
+        if (currentPercent <= targetPercent) {
+          const offset = circumference - (currentPercent / 100) * circumference;
+          circleElem.style.strokeDashoffset = offset;
+          percentageElem.textContent = currentPercent + '%';
+          currentPercent++;
+          requestAnimationFrame(step);
+        }
+      };
+
+      step();
+    });
+  });
+</script>
+
+</body>
+</html>

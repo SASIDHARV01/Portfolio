@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Certifications - Gopi Chandu</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .certifications-section {
+      max-width: 1100px;
+      margin: 100px auto;
+      padding: 0 20px;
+    }
+
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .cert-grid img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+      transition: transform 0.3s ease;
+    }
+
+    .cert-grid img:hover {
+      transform: scale(1.05);
+    }
+
+    .cert-title {
+      text-align: center;
+      font-size: 36px;
+      color: #2c2c2c;
+      margin-bottom: 20px;
+    }
+
+    .cert-description {
+      text-align: center;
+      color: #555;
+      font-size: 18px;
+      margin-bottom: 40px;
+    }
+
+    @media (max-width: 600px) {
+      .cert-title {
+        font-size: 28px;
+      }
+
+      .cert-description {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container1">
+      <p class="logo">Gopi Chandu</p>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="achiv.html">Achievements</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="certifications-section section visible">
+    <h1 class="cert-title">My Certifications</h1>
+    <p class="cert-description">These certificates reflect my learning and hands-on achievements in cybersecurity, programming, and development. (Images are placeholders)</p>
+
+    <div class="cert-grid">
+      <img src="cert1.jpg" alt="Certificate 1" />
+      <img src="cert2.jpg" alt="Certificate 2" />
+      <img src="cert3.jpg" alt="Certificate 3" />
+      <img src="cert4.jpg" alt="Certificate 4" />
+      <img src="cert5.jpg" alt="Certificate 5" />
+      <img src="cert6.jpg" alt="Certificate 6" />
+      <img src="cert7.jpg" alt="Certificate 7" />
+      <img src="cert8.jpg" alt="Certificate 8" />
+      <img src="cert9.jpg" alt="Certificate 9" />
+      <img src="cert10.jpg" alt="Certificate 10" />
+      <img src="cert11.jpg" alt="Certificate 11" />
+      <img src="cert12.jpg" alt="Certificate 12" />
+      <img src="cert13.jpg" alt="Certificate 13" />
+      <img src="cert14.jpg" alt="Certificate 14" />
+      <img src="cert15.jpg" alt="Certificate 15" />
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Gopi Chandu • All rights reserved</p>
+    <div class="social-footer">
+      <a href="mailto:gopichandupaladugu1@gmail.com">Email</a> |
+      <a href="https://github.com/Gopibannu" target="_blank">GitHub</a> |
+      <a href="https://www.linkedin.com/in/gopichandu-paladugu-5979832ba" target="_blank">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

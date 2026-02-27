@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Achievements - Sasidhar</title>
+  <style>
+    body {
+      background: #f5f8ff;
+      color: #222;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      padding: 20px;
+      min-height: 100vh;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+      max-width: 900px;
+    }
+    header h1 {
+      font-size: 2.8rem;
+      color: #1a237e;
+      letter-spacing: 2px;
+      margin-bottom: 6px;
+    }
+    header p {
+      font-size: 1.1rem;
+      color: #444;
+    }
+    .achiv-container {
+      width: 100%;
+      max-width: 900px;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      align-items: center;
+    }
+    .card {
+      background: white;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+      border-radius: 12px;
+      padding: 25px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    }
+    .card h2 {
+      color: #0d47a1;
+      font-size: 1.7rem;
+      margin-bottom: 18px;
+      border-bottom: 2px solid #0d47a1;
+      padding-bottom: 8px;
+    }
+    .card p {
+      font-size: 1rem;
+      line-height: 1.5;
+      color: #555;
+      margin-bottom: 20px;
+    }
+    .letter-card {
+      background: #e3f2fd;
+      border: 2px solid #1e88e5;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 6px 18px rgba(30, 136, 229, 0.35);
+      max-width: 400px;
+      margin: 0 auto;
+    }
+    .letter-card p {
+      font-style: italic;
+      font-weight: 600;
+      color: #0d47a1;
+      font-size: 1.1rem;
+    }
+    .small-cards {
+      display: flex;
+      gap: 30px;
+      width: 100%;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .small-card {
+      flex: 1 1 300px;
+      max-width: 400px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Achievements</h1>
+    <p>A journey of innovation, competitive success, and real-world industry experience.</p>
+  </header>
+
+  <section class="achiv-container">
+    <!-- Featured Achievement -->
+    <div class="card" style="width: 100%; max-width: 700px;">
+      <h2>Industry Experience & Internships</h2>
+      <p>I secured a <strong>Web Development Internship at Flipkart</strong> with a stipend, where I contributed to real-time web applications and gained exposure to production-level systems.</p>
+      <p>I was also <strong>selected as a Web Developer Intern at Sync AI Labs</strong>, further strengthening my experience in building scalable and intelligent web solutions.</p>
+      <div class="letter-card">
+        <p>Recognized for technical excellence and industry readiness</p>
+      </div>
+    </div>
+
+    <!-- Side-by-side achievements -->
+    <div class="small-cards">
+      <div class="card small-card">
+        <h2>Hackathons & Innovation</h2>
+        <p>Winner of a <strong>National-Level Hackathon in Vijayawada</strong> conducted by Brainovision, demonstrating strong problem-solving and rapid prototyping skills.</p>
+        <p>Secured <strong>1st Prize for Best Innovative Idea</strong> at Hackboats, showcasing creativity and practical solution design.</p>
+      </div>
+      <div class="card small-card">
+        <h2>Competitive Coding Excellence</h2>
+        <p>Two-time winner of college coding contests, consistently demonstrating strong algorithmic thinking, problem-solving ability, and performance under pressure.</p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
